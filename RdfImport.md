@@ -9,7 +9,7 @@ The ability to import RDF into a connected Jena store has been identified in the
 
 The following shows the import wizard, the fields are described below.
 
-http://jenatool.googlecode.com/svn/trunk/org.johnstonshome.jenatool.help/html/images/jt-import-rdf.png
+![](https://raw.githubusercontent.com/johnstonskj/jenatool/master//org.johnstonshome.jenatool.help/html/images/jt-import-rdf.png)
 
 * Import URL - the URL of the resource to import.
 * Format - the format of the resource to import.
