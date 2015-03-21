@@ -16,14 +16,14 @@ In the same way I would like to manage test data as a series of RDF resources (i
 
 ## Features
 
-1 Jena Perspective - contains the Jena Explorer View and SPARQL Results View.
-2 Jena Explorer View - to list and store connections to Jena repositories, currently only TDB is supported as a connection type.
-  1 Allows adding a new connection, deleting existing connections and marking connections as "default" for some actions.
-3 SPARQL Results View - a text view that displays results from running SPARQL queries.
-  1 Will append results to the current output to allow aggregating results, also displays timings for queries.
-  2 Results view can be cleared
-4 File Types - registered file types for SPARQL, N-Triples, Turtle, N3 and RDF/XML with associated editors.
-  1 SPARQL file type supports a context menu to run the query, using the default connection as a context.
-  2 RDF file types support a context menu to import the content into one of the connections.
-5 Property Pages - configuration to denote the default behavior of the views:
-  1 For example, selecting the default output representation for DESCRIBE and CONSTRUCT query forms.
+1. Jena Perspective - contains the Jena Explorer View and SPARQL Results View.
+2. Jena Explorer View - to list and store connections to Jena repositories, currently only TDB is supported as a connection type.
+  1. Allows adding a new connection, deleting existing connections and marking connections as "default" for some actions.
+3. SPARQL Results View - a text view that displays results from running SPARQL queries.
+  1. Will append results to the current output to allow aggregating results, also displays timings for queries.
+  2. Results view can be cleared
+4. File Types - registered file types for SPARQL, N-Triples, Turtle, N3 and RDF/XML with associated editors.
+  1. SPARQL file type supports a context menu to run the query, using the default connection as a context.
+  2. RDF file types support a context menu to import the content into one of the connections.
+5. Property Pages - configuration to denote the default behavior of the views:
+  1. For example, selecting the default output representation for DESCRIBE and CONSTRUCT query forms.
