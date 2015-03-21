@@ -2,7 +2,7 @@
 
 The Jena Explorer View is a key component of the Jena perspective in that it provides a persistent list of connections to Jena stores. In the image below you can see the Jena Explorer in the bottom left of the perspective showing two connections.
 
-https://raw.githubusercontent.com/johnstonskj/jenatool/master/org.johnstonshome.jenatool.help/html/images/jt-perspective.png
+![](https://raw.githubusercontent.com/johnstonskj/jenatool/master/org.johnstonshome.jenatool.help/html/images/jt-perspective.png)
 
 ## Actions 
 
