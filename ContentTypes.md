@@ -39,6 +39,7 @@ The following shows the wizard invoked from the `File->New->Other...` menu, it w
 
 Each of the query forms `SELECT`, `ASK`, `DESCRIBE` and `CONSTRUCT` are supported and a distinct template is used for each. The following is an example template generated for a `SELECT` query:
 
+```sparql
     PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
     PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
     PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
@@ -48,3 +49,4 @@ Each of the query forms `SELECT`, `ASK`, `DESCRIBE` and `CONSTRUCT` are supporte
     {
       ?s <http://example.org/v/some-predicate> ?value
     }
+```
